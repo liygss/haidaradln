@@ -216,12 +216,11 @@
             max-height: 78vh;
             object-fit: contain;
             object-position: bottom center;
-            filter: grayscale(100%) contrast(1.06) brightness(0.96);
-            transition: filter 0.5s ease, transform 0.5s ease;
+            transition: transform 0.5s ease;
             position: relative;
             z-index: 2;
         }
-        .hero-visual:hover .hero-portrait { filter: grayscale(0%) contrast(1.02) brightness(1); transform: translateY(-4px); }
+        .hero-visual:hover .hero-portrait { transform: translateY(-4px); }
         .hero-visual::after {
             content: '';
             position: absolute;
